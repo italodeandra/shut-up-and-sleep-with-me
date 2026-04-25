@@ -1,0 +1,50 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: #111;
+  color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: #cde4ff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.shell {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+.topbar {
+  align-items: center;
+  background: #1d1d1d;
+  border-bottom: 1px solid #333;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 10px 14px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.playerHost {
+  min-height: 0;
+}
+
+.playerHost ruffle-player {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
