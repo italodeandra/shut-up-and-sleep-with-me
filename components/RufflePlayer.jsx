@@ -38,9 +38,9 @@ export default function RufflePlayer() {
     player.ruffle().load({
       url: `${swfUrl.pathname}${swfUrl.search}`,
       parameters,
-      autoplay: "on",
-      splashScreen: false,
-      unmuteOverlay: "hidden",
+      autoplay: "off",
+      splashScreen: true,
+      unmuteOverlay: "visible",
     });
   }, [ruffleLoaded, searchParams]);
 
